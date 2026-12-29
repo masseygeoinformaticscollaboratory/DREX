@@ -84,7 +84,7 @@ Please also cite [DILC](https://github.com/masseygeoinformaticscollaboratory/DIL
 
 Hameed, S. N., Ranathunga, S., Prasanna, R., Stock, K., & Jones, C. B. (2025). *Extracting Disaster Impacts and Impact Related Locations in Social Media Posts Using Large Language Models*. arXiv preprint arXiv:2511.21753. https://arxiv.org/abs/2511.21753
 
-> Note: The related paper is currently under review. In the meantime, please cite the arXiv version above.
+> Note: DILC paper is currently under review. In the meantime, please cite the arXiv version above.
 
 ## Acknowledgements
 
